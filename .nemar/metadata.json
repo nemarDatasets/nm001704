@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "The encoding of stochastic regularities is facilitated by action-effect predictions",
+  "description": "Raw EEG recordings from 14 healthy adults performing a choice reaction-time task in which button presses produced tone sequences. The study examines how action-effect predictions facilitate the encoding of stochastic regularities, comparing a specific action-effect mapping condition (SPEC) with an unspecific one (UNSPEC). Data were recorded with 32 channels at 500 Hz in BrainVision format and organized in BIDS.",
+  "methods_description": "EEG was recorded with 32 channels (10/20 system) at 500 Hz in BrainVision format. Participants produced tone sequences by button presses in a choice reaction-time task with SPEC and UNSPEC action-effect conditions. Two participants have two recording runs each.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Korka, Betina": {
       "orcid": "0000-0002-2702-9108",
@@ -27,6 +32,26 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "action-effect prediction"
+    },
+    {
+      "term": "stochastic regularities"
+    },
+    {
+      "term": "predictive processing"
+    },
+    {
+      "term": "auditory perception"
+    },
+    {
+      "term": "choice reaction time"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.4264854",
@@ -49,45 +74,22 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "The encoding of stochastic regularities is facilitated by action-effect predictions",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "2.64 GB (30 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk"
   ],
-  "description": "Raw EEG recordings from 14 healthy adults performing a choice reaction-time task in which button presses produced tone sequences. The study tested whether action-effect predictions facilitate the encoding of stochastic regularities, comparing a specific key-to-tone mapping condition (SPEC) with an unspecific mapping condition (UNSPEC). The data were recorded with 32 channels at 500 Hz and converted to BIDS from a Zenodo deposit.",
-  "methods_description": "32-channel EEG (10/20 layout, including EOG) was recorded at 500 Hz in BrainVision format. Participants performed a choice reaction-time task, producing tones by button press under SPEC (specific action-effect mapping) and UNSPEC (random tone mapping across both keys) conditions. Two participants have an additional shorter partial run.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "action-effect prediction"
-    },
-    {
-      "term": "stochastic regularities"
-    },
-    {
-      "term": "predictive processing"
-    },
-    {
-      "term": "auditory perception"
-    },
-    {
-      "term": "choice reaction time"
-    }
-  ],
-  "source_hash": "06c0c7f73fc614785fac80363b3ed86cc52bac7fed588b7d7ec42834be054766"
+  "source_hash": "1970edf69afad05119aef6c0fd0d15f22c89ea446e42bf9e90616ada0a327c61"
 }
