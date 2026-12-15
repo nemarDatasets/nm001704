@@ -1,22 +1,22 @@
 {
   "trial_type": {
-    "Description": "BrainVision stimulus trigger code. Codes S 11 and S 12 are key-press events (left/right); S 13 and S 14 are tone onsets (standards/deviants in SPEC and UNSPEC conditions). S254/S255 are hardware synchronisation pulses. Full coding described in Korka et al. (2021) Scientific Reports doi:10.1038/s41598-021-86095-4.",
+    "Description": "BrainVision trigger code from original recording (e.g., S 11, S 21, S111 etc.). The Zenodo record 10.5281/zenodo.4264854 description does not document trigger code meanings. Paper Korka et al. 2021 Sci Rep doi:10.1038/s41598-021-86095-4 describes SPEC/UNSPEC conditions and general task but event code table was not found in record metadata or openly accessible text excerpt; refer to paper methods or contact authors for exact mapping. This BIDS file preserves raw codes without inventing semantics.",
     "Levels": {
-      "S 11": "Trigger code S 11 (see paper doi:10.1038/s41598-021-86095-4)",
-      "S 12": "Trigger code S 12 (see paper doi:10.1038/s41598-021-86095-4)",
-      "S 13": "Trigger code S 13 (see paper doi:10.1038/s41598-021-86095-4)",
-      "S 21": "Trigger code S 21 (see paper doi:10.1038/s41598-021-86095-4)",
-      "S 22": "Trigger code S 22 (see paper doi:10.1038/s41598-021-86095-4)",
-      "S 23": "Trigger code S 23 (see paper doi:10.1038/s41598-021-86095-4)",
-      "S 99": "Trigger code S 99 (see paper doi:10.1038/s41598-021-86095-4)",
-      "S111": "Trigger code S111 (see paper doi:10.1038/s41598-021-86095-4)",
-      "S112": "Trigger code S112 (see paper doi:10.1038/s41598-021-86095-4)",
-      "S113": "Trigger code S113 (see paper doi:10.1038/s41598-021-86095-4)",
-      "S211": "Trigger code S211 (see paper doi:10.1038/s41598-021-86095-4)",
-      "S212": "Trigger code S212 (see paper doi:10.1038/s41598-021-86095-4)",
-      "S213": "Trigger code S213 (see paper doi:10.1038/s41598-021-86095-4)",
-      "S254": "Trigger code S254 (see paper doi:10.1038/s41598-021-86095-4)",
-      "S255": "Trigger code S255 (see paper doi:10.1038/s41598-021-86095-4)"
+      "S 11": "Code S 11 present in events.tsv; not documented upstream (see paper doi:10.1038/s41598-021-86095-4)",
+      "S 12": "Code S 12 present in events.tsv; not documented upstream (see paper doi:10.1038/s41598-021-86095-4)",
+      "S 13": "Code S 13 present in events.tsv; not documented upstream (see paper doi:10.1038/s41598-021-86095-4)",
+      "S 21": "Code S 21 present in events.tsv; not documented upstream (see paper doi:10.1038/s41598-021-86095-4)",
+      "S 22": "Code S 22 present in events.tsv; not documented upstream (see paper doi:10.1038/s41598-021-86095-4)",
+      "S 23": "Code S 23 present in events.tsv; not documented upstream (see paper doi:10.1038/s41598-021-86095-4)",
+      "S 99": "Code S 99 present in events.tsv; not documented upstream (see paper doi:10.1038/s41598-021-86095-4)",
+      "S111": "Code S111 present in events.tsv; not documented upstream (see paper doi:10.1038/s41598-021-86095-4)",
+      "S112": "Code S112 present in events.tsv; not documented upstream (see paper doi:10.1038/s41598-021-86095-4)",
+      "S113": "Code S113 present in events.tsv; not documented upstream (see paper doi:10.1038/s41598-021-86095-4)",
+      "S211": "Code S211 present in events.tsv; not documented upstream (see paper doi:10.1038/s41598-021-86095-4)",
+      "S212": "Code S212 present in events.tsv; not documented upstream (see paper doi:10.1038/s41598-021-86095-4)",
+      "S213": "Code S213 present in events.tsv; not documented upstream (see paper doi:10.1038/s41598-021-86095-4)",
+      "S254": "Code S254 present in events.tsv; not documented upstream (see paper doi:10.1038/s41598-021-86095-4)",
+      "S255": "Code S255 present in events.tsv; not documented upstream (see paper doi:10.1038/s41598-021-86095-4)"
     }
   }
 }

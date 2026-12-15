@@ -1,3 +1,4 @@
+derivatives/neuralreport/** annex.largefiles=nothing
 *.html annex.largefiles=nothing
 *.json annex.largefiles=nothing
 *.tsv annex.largefiles=nothing
