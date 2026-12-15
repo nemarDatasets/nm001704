@@ -1,0 +1,7 @@
+1.0.0 2026-12-15
+  - Initial BIDS raw release converted by cl-w2-s13.
+  - Source: Zenodo doi:10.5281/zenodo.4264854 (version 1, CC-BY-4.0).
+  - Converted 14 participants (24.5488 h, 88376 s).
+  - sub-06 and sub-08 each have two runs (run-01: main recording, run-02: shorter partial recording).
+  - Quarantined: PCA_active_14subj_Geomin2.ept, PCA_passive_14subj_Geomin2.ept (BESA .ept format, not BIDS-compatible).
+  - BrainVision .vhdr DataFile/MarkerFile references updated to BIDS-compliant filenames.

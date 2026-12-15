@@ -1,0 +1,20 @@
+{
+  "TaskName": "Top-down stochastic regularity encoding",
+  "Manufacturer": "Brain Products",
+  "ManufacturersModelName": "BrainAmp",
+  "SamplingFrequency": 500,
+  "PowerLineFrequency": 50,
+  "EEGChannelCount": 32,
+  "MiscChannelCount": 0,
+  "RecordingDuration": 6853.56,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": {
+    "BrainAmpDC": {
+      "key": "DC amplifier \u2014 no hardware high-pass"
+    }
+  },
+  "EEGPlacementScheme": "10/20 international system"
+}

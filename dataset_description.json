@@ -1,0 +1,27 @@
+{
+  "Name": "The encoding of stochastic regularities is facilitated by action-effect predictions",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Korka, Betina",
+    "Erich Schr\u00f6ger",
+    "Andreas Widmann"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.4264854",
+      "URL": "https://zenodo.org/records/4264854",
+      "Version": "1"
+    }
+  ],
+  "EthicsApprovals": [
+    "The Ethics Advisory Board of Leipzig University approved the study procedure, in agreement with the Declaration of Helsinki (code of approval: 2020.02.24_eb_41)."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41598-021-86095-4",
+    "https://doi.org/10.5281/zenodo.4264854"
+  ],
+  "DatasetVersion": "1.0.0",
+  "Version": "1.0.0"
+}

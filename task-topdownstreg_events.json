@@ -1,0 +1,22 @@
+{
+  "trial_type": {
+    "Description": "BrainVision stimulus trigger code. Codes S 11 and S 12 are key-press events (left/right); S 13 and S 14 are tone onsets (standards/deviants in SPEC and UNSPEC conditions). S254/S255 are hardware synchronisation pulses. Full coding described in Korka et al. (2021) Scientific Reports doi:10.1038/s41598-021-86095-4.",
+    "Levels": {
+      "S 11": "Trigger code S 11 (see paper doi:10.1038/s41598-021-86095-4)",
+      "S 12": "Trigger code S 12 (see paper doi:10.1038/s41598-021-86095-4)",
+      "S 13": "Trigger code S 13 (see paper doi:10.1038/s41598-021-86095-4)",
+      "S 21": "Trigger code S 21 (see paper doi:10.1038/s41598-021-86095-4)",
+      "S 22": "Trigger code S 22 (see paper doi:10.1038/s41598-021-86095-4)",
+      "S 23": "Trigger code S 23 (see paper doi:10.1038/s41598-021-86095-4)",
+      "S 99": "Trigger code S 99 (see paper doi:10.1038/s41598-021-86095-4)",
+      "S111": "Trigger code S111 (see paper doi:10.1038/s41598-021-86095-4)",
+      "S112": "Trigger code S112 (see paper doi:10.1038/s41598-021-86095-4)",
+      "S113": "Trigger code S113 (see paper doi:10.1038/s41598-021-86095-4)",
+      "S211": "Trigger code S211 (see paper doi:10.1038/s41598-021-86095-4)",
+      "S212": "Trigger code S212 (see paper doi:10.1038/s41598-021-86095-4)",
+      "S213": "Trigger code S213 (see paper doi:10.1038/s41598-021-86095-4)",
+      "S254": "Trigger code S254 (see paper doi:10.1038/s41598-021-86095-4)",
+      "S255": "Trigger code S255 (see paper doi:10.1038/s41598-021-86095-4)"
+    }
+  }
+}
