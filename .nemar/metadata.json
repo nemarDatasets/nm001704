@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The encoding of stochastic regularities is facilitated by action-effect predictions",
-  "description": "Raw EEG recordings from 14 healthy adults performing a choice reaction-time task in which button presses produced tone sequences. The study examines how action-effect predictions facilitate the encoding of stochastic regularities, comparing a specific action-effect mapping condition (SPEC) with an unspecific one (UNSPEC). Data were recorded with 32 channels at 500 Hz in BrainVision format and organized in BIDS.",
-  "methods_description": "EEG was recorded with 32 channels (10/20 system) at 500 Hz in BrainVision format. Participants produced tone sequences by button presses in a choice reaction-time task with SPEC and UNSPEC action-effect conditions. Two participants have two recording runs each.",
+  "description": "Raw 32-channel EEG recorded from 14 healthy adults performing a choice reaction-time task in which button presses produced tone sequences. The study examines how action-effect predictions facilitate the encoding of stochastic regularities, comparing a specific action-effect mapping condition (SPEC) with an unspecific one (UNSPEC). The data were converted to BIDS from the original Zenodo deposit.",
+  "methods_description": "EEG was recorded with BrainVision at 500 Hz from 32 channels (10/20 system) while participants produced tone sequences by button presses in SPEC and UNSPEC conditions. Participants were 14 healthy adults (8 male, mean age 23.3 years). Two participants have two runs each. Event trigger codes are preserved in raw form.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,10 +46,10 @@
       "term": "predictive processing"
     },
     {
-      "term": "auditory perception"
+      "term": "choice reaction-time task"
     },
     {
-      "term": "choice reaction time"
+      "term": "auditory perception"
     }
   ],
   "related_identifiers": [
@@ -80,7 +80,7 @@
     "eeg"
   ],
   "sizes": [
-    "2.64 GB (30 files)"
+    "7.90 GB (76 files)"
   ],
   "formats": [
     ".eeg",
@@ -89,7 +89,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "1970edf69afad05119aef6c0fd0d15f22c89ea446e42bf9e90616ada0a327c61"
+  "source_hash": "dd52ef7b2a281f9cc100ee39cba5cfb914125900b049e16d7cf96c2fde43b160"
 }
