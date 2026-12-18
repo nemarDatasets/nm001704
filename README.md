@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001704-blue)](https://doi.org/10.82901/nemar.nm001704)
+
 # The encoding of stochastic regularities is facilitated by action-effect predictions
 
 Raw EEG data from a study investigating how action-effect predictions facilitate the encoding of stochastic regularities. 14 healthy adult participants performed a choice reaction-time task in which they produced tone sequences by button presses (SPEC and UNSPEC conditions).
